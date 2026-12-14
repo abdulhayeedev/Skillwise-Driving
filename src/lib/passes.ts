@@ -70,11 +70,23 @@ import p69 from "@/assets/passes/skillwise-new-passes/pass-69.jpg";
 import p70 from "@/assets/passes/skillwise-new-passes/pass-70.jpg";
 import p71 from "@/assets/passes/skillwise-new-passes/pass-71.jpg";
 import p72 from "@/assets/passes/skillwise-new-passes/pass-72.jpg";
+import p73 from "@/assets/passes/skillwise-passes-dec/pass-73.jpg";
+import p74 from "@/assets/passes/skillwise-passes-dec/pass-74.jpg";
+import p75 from "@/assets/passes/skillwise-passes-dec/pass-75.jpg";
+import p76 from "@/assets/passes/skillwise-passes-dec/pass-76.jpg";
+import p77 from "@/assets/passes/skillwise-passes-dec/pass-77.jpg";
+import p78 from "@/assets/passes/skillwise-passes-dec/pass-78.jpg";
 
 // Newest-added pass photos are listed first — when adding a new pass photo,
 // add its import above and its number at the TOP of this array (not the
 // bottom), so it shows first on the site.
 export const PASS_IMAGES: string[] = [
+  p78,
+  p77,
+  p76,
+  p75,
+  p74,
+  p73,
   p72,
   p71,
   p70,
